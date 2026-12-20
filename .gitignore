@@ -1,0 +1,29 @@
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+env/
+
+# Face images and biometric data
+dataset/
+
+# Attendance records
+attendance/
+users.csv
+
+# Trained face recognition model
+trainer/
+*.yml
+
+# Environment variables
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
